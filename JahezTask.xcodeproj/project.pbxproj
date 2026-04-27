@@ -6,6 +6,20 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		18EDCFF52F9CDF5D00029030 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 18EDCFF42F9CDF5D00029030 /* Kingfisher */; };
+		AB000010AB00001000000010 /* CommonModule in Frameworks */ = {isa = PBXBuildFile; productRef = AB000011AB00001100000011 /* CommonModule */; };
+		AB000012AB00001200000012 /* NetworkingKit in Frameworks */ = {isa = PBXBuildFile; productRef = AB000013AB00001300000013 /* NetworkingKit */; };
+		AB000014AB00001400000014 /* PersistenceKit in Frameworks */ = {isa = PBXBuildFile; productRef = AB000015AB00001500000015 /* PersistenceKit */; };
+		AB000016AB00001600000016 /* MovieListFeature in Frameworks */ = {isa = PBXBuildFile; productRef = AB000017AB00001700000017 /* MovieListFeature */; };
+		AB000018AB00001800000018 /* MovieDetailsFeature in Frameworks */ = {isa = PBXBuildFile; productRef = AB000019AB00001900000019 /* MovieDetailsFeature */; };
+		ABDD18792F9FB4B2003C05E2 /* CommonModule in Frameworks */ = {isa = PBXBuildFile; productRef = AB8C69F52F9FA5ED000C35F6 /* CommonModule */; };
+		ABDD187A2F9FB4B2003C05E2 /* MovieDetailsFeature in Frameworks */ = {isa = PBXBuildFile; productRef = AB8C69F82F9FA61D000C35F6 /* MovieDetailsFeature */; };
+		ABDD187B2F9FB4B2003C05E2 /* MovieListFeature in Frameworks */ = {isa = PBXBuildFile; productRef = AB8C69FB2F9FA633000C35F6 /* MovieListFeature */; };
+		ABDD187C2F9FB4B2003C05E2 /* NetworkingKit in Frameworks */ = {isa = PBXBuildFile; productRef = ABC397222F9FB2570032556B /* NetworkingKit */; };
+		ABDD187D2F9FB4B2003C05E2 /* PersistenceKit in Frameworks */ = {isa = PBXBuildFile; productRef = ABC397242F9FB2570032556B /* PersistenceKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		18EDCE862F9CCADA00029030 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +66,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				ABDD187D2F9FB4B2003C05E2 /* PersistenceKit in Frameworks */,
+				ABDD187C2F9FB4B2003C05E2 /* NetworkingKit in Frameworks */,
+				ABDD187B2F9FB4B2003C05E2 /* MovieListFeature in Frameworks */,
+				ABDD187A2F9FB4B2003C05E2 /* MovieDetailsFeature in Frameworks */,
+				ABDD18792F9FB4B2003C05E2 /* CommonModule in Frameworks */,
+				18EDCFF52F9CDF5D00029030 /* Kingfisher in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,6 +79,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AB000010AB00001000000010 /* CommonModule in Frameworks */,
+				AB000012AB00001200000012 /* NetworkingKit in Frameworks */,
+				AB000014AB00001400000014 /* PersistenceKit in Frameworks */,
+				AB000016AB00001600000016 /* MovieListFeature in Frameworks */,
+				AB000018AB00001800000018 /* MovieDetailsFeature in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +103,7 @@
 				18EDCE752F9CCAD800029030 /* JahezTask */,
 				18EDCE882F9CCADA00029030 /* JahezTaskTests */,
 				18EDCE922F9CCADA00029030 /* JahezTaskUITests */,
+				18EDCFF32F9CDF5D00029030 /* Frameworks */,
 				18EDCE742F9CCAD800029030 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +116,13 @@
 				18EDCE8F2F9CCADA00029030 /* JahezTaskUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		18EDCFF32F9CDF5D00029030 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +145,12 @@
 			);
 			name = JahezTask;
 			packageProductDependencies = (
+				18EDCFF42F9CDF5D00029030 /* Kingfisher */,
+				AB8C69F52F9FA5ED000C35F6 /* CommonModule */,
+				AB8C69F82F9FA61D000C35F6 /* MovieDetailsFeature */,
+				AB8C69FB2F9FA633000C35F6 /* MovieListFeature */,
+				ABC397222F9FB2570032556B /* NetworkingKit */,
+				ABC397242F9FB2570032556B /* PersistenceKit */,
 			);
 			productName = JahezTask;
 			productReference = 18EDCE732F9CCAD800029030 /* JahezTask.app */;
@@ -135,6 +174,11 @@
 			);
 			name = JahezTaskTests;
 			packageProductDependencies = (
+				AB000011AB00001100000011 /* CommonModule */,
+				AB000013AB00001300000013 /* NetworkingKit */,
+				AB000015AB00001500000015 /* PersistenceKit */,
+				AB000017AB00001700000017 /* MovieListFeature */,
+				AB000019AB00001900000019 /* MovieDetailsFeature */,
 			);
 			productName = JahezTaskTests;
 			productReference = 18EDCE852F9CCADA00029030 /* JahezTaskTests.xctest */;
@@ -195,6 +239,14 @@
 			);
 			mainGroup = 18EDCE6A2F9CCAD800029030;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				18EDCFF22F9CDF3200029030 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				AB8C69F42F9FA5ED000C35F6 /* XCLocalSwiftPackageReference "Packages/CommonModule" */,
+				AB8C69F72F9FA61D000C35F6 /* XCLocalSwiftPackageReference "Packages/MovieDetailsFeature" */,
+				AB8C69FA2F9FA633000C35F6 /* XCLocalSwiftPackageReference "Packages/MovieListFeature" */,
+				AB000002AB00000200000002 /* XCLocalSwiftPackageReference "Packages/NetworkingKit" */,
+				AB000003AB00000300000003 /* XCLocalSwiftPackageReference "Packages/PersistenceKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 18EDCE742F9CCAD800029030 /* Products */;
 			projectDirPath = "";
@@ -402,6 +454,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -433,6 +486,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -457,7 +511,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Jahez.JahezTaskTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -478,7 +532,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Jahez.JahezTaskTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -498,6 +552,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Jahez.JahezTaskUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -517,6 +572,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Jahez.JahezTaskUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -570,6 +626,95 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		AB000002AB00000200000002 /* XCLocalSwiftPackageReference "Packages/NetworkingKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/NetworkingKit;
+		};
+		AB000003AB00000300000003 /* XCLocalSwiftPackageReference "Packages/PersistenceKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PersistenceKit;
+		};
+		AB8C69F42F9FA5ED000C35F6 /* XCLocalSwiftPackageReference "Packages/CommonModule" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/CommonModule;
+		};
+		AB8C69F72F9FA61D000C35F6 /* XCLocalSwiftPackageReference "Packages/MovieDetailsFeature" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/MovieDetailsFeature;
+		};
+		AB8C69FA2F9FA633000C35F6 /* XCLocalSwiftPackageReference "Packages/MovieListFeature" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/MovieListFeature;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		18EDCFF22F9CDF3200029030 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.8.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		18EDCFF42F9CDF5D00029030 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 18EDCFF22F9CDF3200029030 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		AB000011AB00001100000011 /* CommonModule */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB8C69F42F9FA5ED000C35F6 /* XCLocalSwiftPackageReference "Packages/CommonModule" */;
+			productName = CommonModule;
+		};
+		AB000013AB00001300000013 /* NetworkingKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB000002AB00000200000002 /* XCLocalSwiftPackageReference "Packages/NetworkingKit" */;
+			productName = NetworkingKit;
+		};
+		AB000015AB00001500000015 /* PersistenceKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB000003AB00000300000003 /* XCLocalSwiftPackageReference "Packages/PersistenceKit" */;
+			productName = PersistenceKit;
+		};
+		AB000017AB00001700000017 /* MovieListFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB8C69FA2F9FA633000C35F6 /* XCLocalSwiftPackageReference "Packages/MovieListFeature" */;
+			productName = MovieListFeature;
+		};
+		AB000019AB00001900000019 /* MovieDetailsFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB8C69F72F9FA61D000C35F6 /* XCLocalSwiftPackageReference "Packages/MovieDetailsFeature" */;
+			productName = MovieDetailsFeature;
+		};
+		AB8C69F52F9FA5ED000C35F6 /* CommonModule */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CommonModule;
+		};
+		AB8C69F82F9FA61D000C35F6 /* MovieDetailsFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MovieDetailsFeature;
+		};
+		AB8C69FB2F9FA633000C35F6 /* MovieListFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MovieListFeature;
+		};
+		ABC397222F9FB2570032556B /* NetworkingKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB000002AB00000200000002 /* XCLocalSwiftPackageReference "Packages/NetworkingKit" */;
+			productName = NetworkingKit;
+		};
+		ABC397242F9FB2570032556B /* PersistenceKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AB000003AB00000300000003 /* XCLocalSwiftPackageReference "Packages/PersistenceKit" */;
+			productName = PersistenceKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 18EDCE6B2F9CCAD800029030 /* Project object */;
 }
