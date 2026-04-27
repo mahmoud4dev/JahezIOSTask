@@ -1,0 +1,45 @@
+# Xcode
+.DS_Store
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+build/
+DerivedData/
+*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+.swiftpm/
+
+# Swift Package Manager
+.build/
+.swiftpm/xcode/package.xcworkspace/
+*.xcodeproj/xcuserdata/
+.swiftpm/config/registries.json
+.swiftpm/configuration/
+
+# CocoaPods
+Pods/
+Podfile.lock
+*.xcworkspace
+
+# Environment
+.env
+.env.local
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Test Coverage
+coverage/
+*.profraw
+*.profdata

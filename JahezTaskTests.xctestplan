@@ -1,0 +1,25 @@
+{
+  "configurations" : [
+    {
+      "id" : "0ADA425A-F646-4490-9BEF-384D38DE7A8D",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:JahezTask.xcodeproj",
+        "identifier" : "18EDCE842F9CCADA00029030",
+        "name" : "JahezTaskTests"
+      }
+    }
+  ],
+  "version" : 1
+}
